@@ -1,1 +1,1 @@
-.
+* docker info : machine docker info(can use hyper-v to modify the machine perf)* 
