@@ -12,6 +12,7 @@
 * docker start .... : start existent container
 * docker Stop .... : stop running container
 * docker inspect ... : inspect the container information
+* docker create ... : create container form image
 <br />
 
 * docker rm ... : destroy a container 
