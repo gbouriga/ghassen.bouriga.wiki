@@ -10,6 +10,7 @@
 * **docker run -p**(port) **--name**(give name to container) **--it**(interactive cmd line) **-d**(detach run in background) ....**:version** : download a new image and start it in a new container
 * docker start .... : start existent container
 * docker Stop .... : stop running container
+* docker inspect ... : inspect the container information
 
 
 * docker rm ... : destroy a container 
