@@ -5,7 +5,7 @@
 * docker ps -a : get list of process executed in container with the images name
 * docker images : get list of containers by images
 
-* **docker run -p**(port) **--name**(give name to container) **--it**(interactive cmd line) ....**:version** : download a new image and start it in a new container
+* **docker run -p**(port) **--name**(give name to container) **--it**(interactive cmd line) * -d(detach run in background) ....**:version** : download a new image and start it in a new container
 * docker start .... : start existent container
 * docker Stop .... : stop running container
 
