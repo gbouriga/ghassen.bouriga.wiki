@@ -1,1 +1,16 @@
 * docker info : machine docker info(can use hyper-v to modify the machine perf)
+* docker version : check server/client version 
+
+* docker ps : get process running in container
+* docker ps -a : get list of process executed in container with the images name
+* docker images : get list of containers by images
+
+* **docker run -p**(port) **--name**(give name to container) **--it**(interactive cmd line) ....**:version** : download a new image and start it in a new container
+* docker start .... : start existent container
+* docker Stop .... : stop running container
+
+* docker rm ... : destroy a container 
+* docker rmi ... : destroy an image
+
+
+
