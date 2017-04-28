@@ -1,5 +1,5 @@
 * docker info : machine docker info(can use hyper-v to modify the machine perf)
-* docker version : check server/client version 
+* docker version : check server/client version \n
 
 
 * docker ps : get process running in container
