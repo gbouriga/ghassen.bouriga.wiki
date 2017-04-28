@@ -4,8 +4,8 @@
 <br />
 
 * **docker ps** : get process running in container
-* docker ps -a : get list of process executed in container with the images name
-* docker images : get list of containers by images
+* **docker ps -a** : get list of process executed in container with the images name
+* **docker images** : get list of containers by images
 <br />
 
 * **docker pull** ... : download images without starting in container
